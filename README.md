@@ -16,12 +16,11 @@ I am interested in opportunities involving computational and experimental fluid 
 
 ## Research interests
 
-- Turbulence, turbulence modelling and high-fidelity CFD
+- Turbulence modelling and high-fidelity CFD
 - Computational and experimental aerodynamics
 - Convective heat transfer and thermal-fluid systems
 - Computational aeroacoustics and hydroacoustics
 - Fluid–structure interaction and moving/deforming meshes
-- Numerical methods, scientific computing and verification & validation
 
 ## Interactive computational engineering portfolio
 
