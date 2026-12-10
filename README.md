@@ -1,6 +1,6 @@
 # Kevin Savio Swamy
 
-**Aeronautical Engineer | Computational Fluid Dynamics | Computational Aerodynamics | Aeroacoustics**
+**Computational & Experimental Fluid Mechanics | Turbulence & Aerodynamics**
 
 [M.Sc. Aeronautical Engineering — Linköping University](https://liu.se/en) · Mumbai, India
 
