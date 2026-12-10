@@ -12,7 +12,7 @@ I am an aeronautical engineer with research experience in computational fluid dy
 
 During my research at BITS Pilani, Goa, I developed finite-element LPCE–ALE formulations for moving-boundary hydroacoustics in MATLAB and C++, implemented dynamic-mesh methodologies and Fluent UDFs for morphing hydrofoils, and investigated ship airwakes using RANS and hybrid RANS–LES approaches.
 
-I am interested in doctoral research and engineering R&D opportunities involving computational and experimental fluid mechanics, with particular emphasis on turbulence, aerodynamics, heat transfer, aeroacoustics and fluid–structure interaction.
+I am interested in opportunities involving computational and experimental fluid mechanics, with particular emphasis on turbulence, aerodynamics, heat transfer, aeroacoustics and fluid–structure interaction.
 
 ## Research interests
 
