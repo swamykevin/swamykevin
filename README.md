@@ -4,7 +4,7 @@
 
 [M.Sc. Aeronautical Engineering — Linköping University](https://liu.se/en) · Mumbai, India
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kevinsswamy/) [![GitHub](https://img.shields.io/badge/GitHub-Research%20Projects-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/swamykevin?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kevinsswamy/) [![GitHub](https://img.shields.io/badge/GitHub-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/swamykevin?tab=repositories)
 
 ## About me
 
