@@ -8,19 +8,67 @@
 
 ## About me
 
-I am an aeronautical engineer with research experience in computational fluid dynamics (CFD), computational aeroacoustics (CAA), turbulence modelling and unsteady aerodynamic flows. My work combines numerical formulation, solver implementation, high-fidelity flow analysis and verification and validation to investigate fluid-dynamic and fluid–structure–acoustic phenomena.
+I am an Aeronautical Engineer with an M.Sc. from Linköping University, Sweden, specialising in computational and experimental fluid mechanics, turbulence, aerodynamics and numerical methods.
 
-During my research at BITS Pilani, Goa, I developed finite-element LPCE–ALE formulations for moving-boundary hydroacoustics in MATLAB and C++, implemented dynamic-mesh methodologies and Fluent UDFs for morphing hydrofoils, and investigated ship airwakes using RANS and hybrid RANS–LES approaches.
+My research experience includes turbulent airwakes, bio-inspired morphing foils, computational hydroacoustics, UAV aerodynamics and experimental wind-tunnel investigations.
 
-I am interested in opportunities involving computational and experimental fluid mechanics, with particular emphasis on turbulence, aerodynamics, heat transfer, aeroacoustics and fluid–structure interaction.
+This GitHub portfolio focuses on the mathematical formulation, numerical implementation, verification and physical interpretation of fluid mechanics problems.
 
-## Research interests
+Computational Research Portfolio
 
-- Turbulence modelling and high-fidelity CFD
-- Computational and experimental aerodynamics
-- Convective heat transfer and thermal-fluid systems
-- Computational aeroacoustics and hydroacoustics
-- Fluid–structure interaction and moving/deforming meshes
+Incompressible Fluid Mechanics
+
+Transient Couette flow using explicit RK2 and implicit BDF2.
+
+Staggered-grid finite volume methods and SIMPLE.
+
+Body-fitted cylinder-flow solvers and coupled pressure–velocity formulations.
+
+Compressible Fluid Mechanics
+
+Quasi-one-dimensional Euler equations and De Laval nozzle flows.
+
+Oblique shocks and Prandtl–Meyer expansions.
+
+Supersonic flat-plate boundary layers.
+
+MacCormack schemes and shock-capturing methods.
+
+Computational Aerodynamics
+
+Constant-source/linear-vortex panel method (CS-LVPM).
+
+Hess–Smith source–vortex panel method.
+
+Horseshoe vortex lattice method.
+
+Three-dimensional source–doublet panel method.
+
+Computational Aeroacoustics
+
+Ffowcs Williams–Hawkings acoustic formulations.
+
+MATLAB port of OpenCFD-FWH.
+
+Acoustic benchmark investigations.
+
+Technical Expertise
+
+Numerical Methods: FDM, FVM, FEM, VLM, panel methods, SIMPLE, Rhie–Chow, QUICK, MacCormack, RK2 and BDF2.
+
+Turbulence Modelling: RANS, URANS, DDES, SAS and LES benchmarking.
+
+Programming: MATLAB, C, C++, Python and Bash.
+
+Engineering Software: ANSYS Fluent, ANSYS CFX, OpenFOAM, ANSA and Gmsh.
+
+Scientific Computing: Linux, HPC, SLURM, Git, numerical verification and validation.
+
+Research Interests
+
+Turbulence | Aerodynamics | Heat Transfer | Aeroacoustics | Hydroacoustics | Fluid–Structure Interaction
+
+My objective is to connect fundamental fluid mechanics, mathematical modelling and numerical methods with practical engineering applications, emphasising physical understanding and numerical accuracy.
 
 ## Interactive computational engineering portfolio
 
