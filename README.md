@@ -230,7 +230,7 @@ Completed 38 Coursera and Udemy certificates, including three specialisations an
 
 I welcome academic and industrial research collaborations in computational and experimental fluid mechanics, particularly in turbulence, aerodynamics, heat transfer, aeroacoustics, hydroacoustics and fluid–structure interaction.
 
-I am interested in funded doctoral research, scientific computing and research-oriented engineering opportunities that combine fundamental flow physics with computational and experimental investigations.
+I am interested in industrial R&D, CFD/CAE, scientific computing and research-oriented engineering opportunities that combine fundamental flow physics, computational modelling, experimental investigations and practical engineering applications.
 
 ## Connect
 
