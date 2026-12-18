@@ -190,7 +190,6 @@ Selected coursework:
 - Industrial and Experimental Aerodynamics
 - Aerodynamics Laboratory
 - Design, Modeling and Analysis Laboratory
-- Simulation Laboratory
 
 ## Selected Research Outputs
 
